@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1763296443102,
+      "tag": "0000_lively_squirrel_girl",
+      "breakpoints": true
+    }
+  ]
+}
